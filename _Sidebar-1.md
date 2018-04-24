@@ -4,8 +4,9 @@
 [Workflow](https://github.com/HighOctaneDriverless/bobcat/wiki/workflow)
 
 ### Important web pages
-[HighOctanes Homepage](http://www.high-octane-motorsports.de/home/) 
-[Plone](http://octanes.mfk.uni-erlangen.de:8080/homoplone)
+[HighOctanes Homepage](http://www.high-octane-motorsports.de/home/)  
+[Plone](http://octanes.mfk.uni-erlangen.de:8080/homoplone)  
+[ROS Wiki](http://wiki.ros.org/)
 
 ### Problems:
 [Problem 1](https://github.com/HighOctaneDriverless/bobcat/wiki/Problem-1)
