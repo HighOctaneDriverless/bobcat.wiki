@@ -29,5 +29,5 @@ if you want to detect the cones with a lidar for example
 roslaunch obstacle_detector nodes.launch  
 now you can add it in rviz
 
-
-
+# C) Further Information
+If you need more information for working with the packages please check the README files in every folder
