@@ -1,2 +1,2 @@
-This wiki was built by
+This wiki was built by  
 Meike and Benni
