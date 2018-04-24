@@ -1,8 +1,8 @@
 # A) Load new Project
-$ cd ~/catkin_ws/src/
+$ cd ~/catkin_ws/src/  
 $ git clone <LINK from github.com of our project> (e.g. bobcat: https://github.com/HighOctaneDriverless/bobcat.git)
 
-every time the source code changes:
+every time the source code changes you have to compile again:  
 ~/catkin_ws $ catkin_make
 # B) Starting Simulators
 for starting the simulator we have several launchfiles
