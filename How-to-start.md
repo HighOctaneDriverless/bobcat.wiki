@@ -1,5 +1,7 @@
 For our project we use [ROS Kinetic Kame](http://wiki.ros.org/kinetic). ROS is a software framework for robots based on  publisher-subscriber communication. ROS Kinetic Kame is targeted at the Ubuntu 16.04  (Why we use ROS Kinetic Kame and Ubuntu 16.04 **klick here** > this will be a link soon)  
 
+> blabla
+
 In this section you can get to know how:
 1. How to install Ubuntu
 2. How to install ROS Kinetic Kame
