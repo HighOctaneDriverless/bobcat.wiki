@@ -3,5 +3,4 @@
 
 ### General information
 [Home](https://github.com/HighOctaneDriverless/bobcat/wiki)
-
 [How to start](https://github.com/HighOctaneDriverless/bobcat/wiki/How-to-start)
