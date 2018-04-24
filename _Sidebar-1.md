@@ -4,7 +4,7 @@
 [Workflow](https://github.com/HighOctaneDriverless/bobcat/wiki/workflow)
 
 ### Important web pages
-[HighOctaneDriverless on GitHub](https://github.com/HighOctaneDriverless)  
+[HighOctanes Homepage](http://www.high-octane-motorsports.de/home/) 
 [Plone](http://octanes.mfk.uni-erlangen.de:8080/homoplone)
 
 ### Problems:
