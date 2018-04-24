@@ -1,7 +1,7 @@
 ### General information
 [Home](https://github.com/HighOctaneDriverless/bobcat/wiki)  
 [How to start](https://github.com/HighOctaneDriverless/bobcat/wiki/How-to-start)  
-[Workflow](https://github.com/HighOctaneDriverless/bobcat/wiki/workflow)
+[Workflow](https://github.com/HighOctaneDriverless/bobcat/wiki/workflow)  
 [Future Ideas](https://github.com/HighOctaneDriverless/bobcat/wiki/Future-Ideas)
 
 ### Important web pages
