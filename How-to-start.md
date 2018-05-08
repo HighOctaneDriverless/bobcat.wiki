@@ -20,7 +20,9 @@ Open [Ubuntu install of ROS Kinetic](http://wiki.ros.org/kinetic/Installation/Ub
 ### 3. Create workspace
 To set up the proper environment open the [Installing and Configuring Your ROS Environment](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) tutorial and follow the steps creating a **catkin** workspace. This is the place all packages go to.
 
-The [ROS Tutorial](http://wiki.ros.org/ROS/Tutorials) will come in quite handy.
+The [ROS Tutorial](http://wiki.ros.org/ROS/Tutorials) will come in quite handy.   
+
+In order to run our project you need to install the [following packages](https://github.com/HighOctaneDriverless/bobcat/wiki/Packages-you-need-to-install).
 
 ### 4. Get a github.com account
 For shared communication and coding we use GitHub. Our project as well as the current repository you can find [here](https://github.com/HighOctaneDriverless). In order to contribute to the project you need to sign up on GitHub and be invited to the project by an admin (contact your teamleader).
