@@ -1,0 +1,2 @@
+### Github.com
+For shared communication and coding we use GitHub. Our project as well as the current repository you can find [here](https://github.com/HighOctaneDriverless). In order to contribute to the project you need to sign up on GitHub and be invited to the project by an admin (contact your teamleader).
