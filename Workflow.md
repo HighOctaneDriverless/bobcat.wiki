@@ -2,8 +2,8 @@
 $ cd ~/catkin_ws/src/  
 $ git clone <LINK from github.com of our project> (e.g. bobcat: https://github.com/HighOctaneDriverless/bobcat.git)  
 
-before starting your work, pull from git so your branch is up to date:  
-$ git pull
+before starting your work, pull from git so your branch is up to date: (you have to be in the bobcat folder) 
+$ git pull origin dev
 
 every time the source code changes you have to compile again:  
 ~/catkin_ws $ catkin_make
