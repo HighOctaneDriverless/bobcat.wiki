@@ -22,10 +22,6 @@ To set up the proper environment open the [Installing and Configuring Your ROS E
 
 The [ROS Tutorial](http://wiki.ros.org/ROS/Tutorials) will come in quite handy.   
 
-In order to run our project you need to install the [following packages](https://github.com/HighOctaneDriverless/bobcat/wiki/Packages-you-need-to-install).
-
-### 4. Get a github.com account
-For shared communication and coding we use GitHub. Our project as well as the current repository you can find [here](https://github.com/HighOctaneDriverless). In order to contribute to the project you need to sign up on GitHub and be invited to the project by an admin (contact your teamleader).
+In order to run our project you need to install the [following packages](https://github.com/HighOctaneDriverless/bobcat/wiki/Packages-you-need-to-install).   
    
-   
-Once you installed and prepared everything you can go on with the [Workflow](https://github.com/HighOctaneDriverless/bobcat/wiki/workflow) section.
+Once you installed and prepared everything you need to "clone" the repository. This will download the source code of our project to your computer. How to do this and in order to see how to run everything you can go on with the [Workflow](https://github.com/HighOctaneDriverless/bobcat/wiki/workflow) section.
