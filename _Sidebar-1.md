@@ -11,5 +11,7 @@
 [Plone](http://octanes.mfk.uni-erlangen.de:8080/homoplone)  
 [ROS Wiki](http://wiki.ros.org/)
 
-### Problems:
+### Problems:   
+[Problems 1](https://github.com/HighOctaneDriverless/bobcat/wiki/Problems)   
+
 [TODO Wiki](https://github.com/HighOctaneDriverless/bobcat/wiki/TODO-Wiki)
