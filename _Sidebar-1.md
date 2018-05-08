@@ -3,6 +3,7 @@
 [How to start](https://github.com/HighOctaneDriverless/bobcat/wiki/How-to-start)  
 [Workflow](https://github.com/HighOctaneDriverless/bobcat/wiki/workflow)  
 [Future Ideas](https://github.com/HighOctaneDriverless/bobcat/wiki/Future-Ideas)
+[Packages to install](https://github.com/HighOctaneDriverless/bobcat/wiki/Packages-you-need-to-install)
 
 ### Important web pages
 [HighOctanes Homepage](http://www.high-octane-motorsports.de/home/)  
