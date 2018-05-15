@@ -1,0 +1,1 @@
+For the Usage of custom meshes you have to store them into the .gazebo folder in your home directory. For example the meshes of the bobcat_gazebo model have to be stores there so that the lidar_track_new.world model runs without problems.
