@@ -3,6 +3,7 @@
 [How to start](https://github.com/HighOctaneDriverless/bobcat/wiki/How-to-start)  
 [Workflow](https://github.com/HighOctaneDriverless/bobcat/wiki/workflow)  
 [Packages to install](https://github.com/HighOctaneDriverless/bobcat/wiki/Packages-you-need-to-install)   
+[Adding Models to Gazebo](https://github.com/HighOctaneDriverless/bobcat/wiki/Adding-Models-to-Gazebo)
 
 [Future Ideas](https://github.com/HighOctaneDriverless/bobcat/wiki/Future-Ideas)  
 
