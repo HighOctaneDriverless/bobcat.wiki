@@ -7,6 +7,7 @@
 Armadillo is not installed properly. Go to "Packages you neet to install" and do the Armadillo installation.
 
 
+Rosserial
 >Unable to sync with device; possible link problem or link software version mismatch such as hydro rosserial_python with >groovy Arduino
 
 **Solution**
