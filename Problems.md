@@ -13,3 +13,10 @@ Rosserial
 
 **Solution**
 Don't use any Serial functionality in the Arduino sketch, not even "Serial.begin(9600);" 
+
+
+Ros in Network:
+If you want to subscribe / publish data from another device in the same network you have to run the command:
+>export ROS_MASTER_URI=http://ip_master:11311> in every terminal
+If its not working try to run:
+>export ROS_IP=ip_slave(own device)>
