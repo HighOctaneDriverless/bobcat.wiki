@@ -7,6 +7,10 @@
 
 [Future Ideas](https://github.com/HighOctaneDriverless/bobcat/wiki/Future-Ideas)  
 
+
+### Documentation   
+IMU
+
 ### Important web pages
 [HighOctanes Homepage](http://www.high-octane-motorsports.de/home/)  
 [Plone](http://octanes.mfk.uni-erlangen.de:8080/homoplone)  
