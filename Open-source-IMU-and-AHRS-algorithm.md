@@ -1,0 +1,4 @@
+> In 2009 Sebastian Madgwick developed an IMU and AHRS sensor fusion algorithm as part of his Ph.D research at the University of Bristol. The algorithm was posted on Google Code with IMU, AHRS and camera stabilisation application demo videos on YouTube. - x-io Technologies (http://x-io.co.uk/open-source-imu-and-ahrs-algorithms/)
+
+For further detail visit [x-io Technologies](http://x-io.co.uk/open-source-imu-and-ahrs-algorithms/). For a first attempt only IMU (Gyro + Acc) might be enough. In a second step AHRS (Gyro + Acc + Mag) could be used. According to the current status (June 2018) the source code regarding magnetometer is not working yet. Regarding this visit [diydrones - madgwick-imu-ahrs](https://diydrones.com/forum/topics/madgwick-imu-ahrs-and-fast-inverse-square-root?id=705844%3ATopic%3A1018435&page=1)
+ 
