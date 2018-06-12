@@ -5,17 +5,19 @@
 
 **Solution**   
 Armadillo is not installed propehttps://github.com/HighOctaneDriverless/bobcat/wiki/_newrly. Go to "Packages you neet to install" and do the Armadillo installation.
-
-
-
-Rosserial
+    
+***
+     
+### Rosserial
 >Unable to sync with device; possible link problem or link software version mismatch such as hydro rosserial_python with >groovy Arduino
 
 **Solution**
 Don't use any Serial functionality in the Arduino sketch, not even "Serial.begin(9600);" 
 
+***
+   
 
-Ros in Network:
+### Ros in Network:
 If you want to subscribe / publish data from another device in the same network you have to run the command
 > export ROS_MASTER_URI=http://ip_master:11311
 
