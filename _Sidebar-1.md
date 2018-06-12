@@ -9,7 +9,7 @@
 
 
 ### Documentation   
-[Open Source IMU and AHRS](https://github.com/HighOctaneDriverless/bobcat/wiki/Open-source-IMU-and-AHRS-algorithm)
+[Open source IMU and AHRS algorithm](https://github.com/HighOctaneDriverless/bobcat/wiki/Open-source-IMU-and-AHRS-algorithm)
 
 ### Important web pages
 [HighOctanes Homepage](http://www.high-octane-motorsports.de/home/)  
