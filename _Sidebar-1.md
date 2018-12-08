@@ -10,6 +10,7 @@
 
 ### Documentation   
 [Open source IMU and AHRS algorithm](https://github.com/HighOctaneDriverless/bobcat/wiki/Open-source-IMU-and-AHRS-algorithm)
+[Pylon Camera](https://github.com/HighOctaneDriverless/bobcat/wiki/Pylon-Camera)
 
 ### Important web pages
 [HighOctanes Homepage](http://www.high-octane-motorsports.de/home/)  
