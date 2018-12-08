@@ -1,1 +1,1 @@
-For includig the basler camera into the project follow the instructions[here](https://github.com/magazino/pylon_camera)
+For includig the basler camera into the project follow the instructions [here](https://github.com/magazino/pylon_camera)
